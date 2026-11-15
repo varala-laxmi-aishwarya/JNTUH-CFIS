@@ -56,7 +56,9 @@ def login():
         # --- THIS IS WHERE THE SQL QUERY RUNS ---
         query = "SELECT * FROM users WHERE username = %s AND password = %s"
         cursor.execute(query, (username, password))
+        print("Generated SQL:", query)
         user = cursor.fetchone()  # Fetches matching user if credentials are valid
+        print("Executed Query:", cursor.statement)
 
         cursor.close()
         db.close()
