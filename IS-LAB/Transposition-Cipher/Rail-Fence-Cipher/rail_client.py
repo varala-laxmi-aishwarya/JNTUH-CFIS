@@ -19,3 +19,9 @@ print("Encrypted:", ciphertext)
 
 client.send(ciphertext.encode())
 client.close()
+
+
+# Sample Input: Plaintext = MONSOON_EXPRESS
+# Rails = 3
+# Sample Output: Encrypted = MOXSRNSN_PESOE  
+# Decrypted = MONSOON_EXPRESS
