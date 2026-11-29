@@ -22,3 +22,9 @@ print("Encrypted:", ciphertext)
 # Send length and ciphertext together
 client.send(f"{length}:{ciphertext}".encode())
 client.close()
+
+
+# Sample Input: Plaintext: MUMBAI
+# Keyword: KEYS
+# Encrypted: UIMABXMX
+# Sample Output: Decrypted message :  MUMBAI
