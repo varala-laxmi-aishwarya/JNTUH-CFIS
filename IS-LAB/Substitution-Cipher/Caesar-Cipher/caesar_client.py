@@ -20,3 +20,8 @@ print("Encrypted: ", ciphertext)
 
 client.send(ciphertext.encode())
 client.close()
+
+# Sample Input: Plaintext = HYDERABAD METRO
+# Shift = 7
+# Sample Output: Encrypted = OFLKLYHHK TLYAV
+# Decrypted = HYDERABAD METRO
