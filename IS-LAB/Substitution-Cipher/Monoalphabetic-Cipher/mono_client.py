@@ -31,3 +31,8 @@ else:
     print("Invalid key! Must be exactly 26 letters.")
 
 client.close()
+
+# Sample Input: Plaintext = ZIGZAG
+# Key = QWERTYUIOPASDFGHJKLZXCVBNM
+# Sample Output: Encrypted = MOAMQG 
+# Decrypted = ZIGZAG
