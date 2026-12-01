@@ -1,0 +1,6 @@
+USE dbs_matrix_dac;
+
+CREATE TABLE D2 (
+    DocID INT NOT NULL PRIMARY KEY,
+    Info  VARCHAR(200) NOT NULL
+);
