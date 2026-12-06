@@ -1,0 +1,1 @@
+CREATE DATABASE dbs_mac_lab;
